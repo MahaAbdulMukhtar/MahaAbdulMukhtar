@@ -6,7 +6,7 @@
 <h3 align="center">Full Stack Developer (MERN) • React • UI/UX</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Frontend+Developer;UI%2FUX+Designer;Learning+Full+Stack+Development;Building+Creative+Digital+Experiences&center=true&width=500&height=45">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Fullstack+Developer;UI%2FUX+Designer;MERN+Stack+Development;Building+Creative+Digital+Experiences&center=true&width=500&height=45">
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 
 <h2 align="center">🛠 Tech Stack</h2>
 
-<h3 align="center">Frontend</h3>
+<h3 align="center">Stack</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
@@ -58,18 +58,6 @@
 
 <p align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MahaAbdulMukhtar&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=MahaAbdulMukhtar&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=MahaAbdulMukhtar&layout=compact&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MahaAbdulMukhtar&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
 
 ---
@@ -115,12 +103,10 @@ A static HTML & CSS page built with semantic markup, Flexbox, and CSS Grid.
 <p align="center">
   <a href="https://www.linkedin.com/in/mahashahzadiabdulmukhtar/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="mailto:mahaabdulmukhtar@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-    <img src="https://skillicons.dev/icons?i=gmail" height="40" />
   </a>
 </p>
 
